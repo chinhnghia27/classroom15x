@@ -1,0 +1,5 @@
+{
+  "name": "VibeGames",
+  "description": "A modern, responsive online gaming portal inspired by Poki.",
+  "requestFramePermissions": ["fullscreen"]
+}
